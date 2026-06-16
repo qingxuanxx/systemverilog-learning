@@ -12,6 +12,7 @@ sv_code/
 ├── ch4/                 # 第4章：连接设计和测试平台
 ├── ch5/                 # 第5章：面向对象编程基础
 ├── ch6/                 # 第6章：随机化
+├── ch7/                 # 第7章：线程以及线程间的通信
 │   ├── 1.sv, 2.sv ...   # 源码
 │   ├── chX学习笔记.md     # 章节学习笔记
 │   ├── Makefile          # 从模板复制的
@@ -82,6 +83,7 @@ sv_code/
 | 第4章 连接设计和测试平台 | `ch4/ch4学习笔记.md` | `interface`/`modport`、`clocking block`、`program` 块、SVA 断言、竞争冒险 |
 | 第5章 面向对象编程基础 | `ch5/ch5学习笔记.md` | `class`/`object`/`handle`、构造函数、静态变量/方法、组合、深拷贝/浅拷贝、访问控制 |
 | 第6章 随机化 | `ch6/ch6学习笔记.md` | `rand`/`randc`、`constraint`/`inside`/`dist`、`constraint_mode`、`randomize() with`、数组约束、事务序列 |
+| 第7章 线程以及线程间的通信 | `ch7/ch7学习笔记.md` | `fork`/`join`/`join_none`/`join_any`、`disable`/`disable fork`、`event`/`semaphore`/`mailbox` |
 
 ## 新建章节
 
@@ -132,4 +134,4 @@ end
 | OS | Ubuntu 22.04.5 LTS, VMware 虚拟机 |
 | X Server | VcXsrv (Windows) |
 
-> 2026-06-14 更新
+> 2026-06-16 更新
