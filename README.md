@@ -17,6 +17,8 @@ sv_code/
 ├── ch5/                 # 第5章：面向对象编程基础
 ├── ch6/                 # 第6章：随机化
 ├── ch7/                 # 第7章：线程以及线程间的通信
+├── ch8/                 # 第8章：OOP高级技巧（继承、多态等）
+├── ch9/                 # 第9章：功能覆盖率
 └── ...
 ```
 
@@ -84,6 +86,8 @@ sv_code/
 | 第5章 面向对象编程基础 | `ch5/ch5学习笔记.md` | `class`/`object`/`handle`、构造函数、静态变量/方法、组合、深拷贝/浅拷贝、访问控制 |
 | 第6章 随机化 | `ch6/ch6学习笔记.md` | `rand`/`randc`、`constraint`/`inside`/`dist`、`constraint_mode`、`randomize() with`、数组约束、事务序列 |
 | 第7章 线程以及线程间的通信 | `ch7/ch7学习笔记.md` | `fork`/`join`/`join_none`/`join_any`、`disable`/`disable fork`、`event`/`semaphore`/`mailbox` |
+| 第8章 OOP高级技巧 | `ch8/ch8学习笔记.md` | 继承、多态、虚方法、`$cast` 向下转型、抽象类、纯虚方法 |
+| 第9章 功能覆盖率 | `ch9/ch9学习笔记.md` | `covergroup`/`coverpoint`、交叉覆盖率、仓（bin）、覆盖率选项、采样触发 |
 
 ## 新建章节
 
@@ -134,4 +138,4 @@ end
 | OS | Ubuntu 22.04.5 LTS, VMware 虚拟机 |
 | X Server | VcXsrv (Windows) |
 
-> 2026-06-16 更新
+> 2026-07-24 更新
