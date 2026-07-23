@@ -9,16 +9,11 @@ sv_code/
 ├── Makefile.template    # 通用 Makefile，新建章节时复制
 ├── ch2/                 # 第2章：数据类型
 │   ├── 1.sv, 2.sv ...   # 源码
-│   ├── ch2学习笔记.md     # 章节学习笔记
 │   ├── Makefile          # 从模板复制的
 │   └── build/            # 编译生成（gitignore）
 ├── ch3/                 # 第3章：过程语句和子程序
 ├── ch4/                 # 第4章：连接设计和测试平台
 ├── ch5/                 # 第5章：面向对象编程基础
-├── ch6/                 # 第6章：随机化
-├── ch7/                 # 第7章：线程以及线程间的通信
-├── ch8/                 # 第8章：OOP高级技巧（继承、多态等）
-├── ch9/                 # 第9章：功能覆盖率
 └── ...
 ```
 
@@ -75,19 +70,6 @@ sv_code/
 | `8.sv` | ref 传递句柄 + 垃圾回收 | `ref` 才能修改外部句柄、SV 自动 GC 回收无引用对象 |
 | `9.sv` | pack/unpack 字节流 | `packed struct` 中介、`{>>{}}` 流操作符实现 class ↔ byte[] 转换 |
 
-
-## 学习笔记
-
-| 章节 | 文件 | 内容 |
-|------|------|------|
-| 第2章 数据类型 | `ch2/ch2学习笔记.md` | `logic`/`bit`、定宽数组/动态数组/队列/关联数组、数组方法、`struct`/`enum`/`string`、类型转换 |
-| 第3章 过程语句和子程序 | `ch3/ch3学习笔记.md` | `for`/`break`/`continue`、task/function/void、`ref`/`const ref` 参数、`automatic` 存储、时间值 |
-| 第4章 连接设计和测试平台 | `ch4/ch4学习笔记.md` | `interface`/`modport`、`clocking block`、`program` 块、SVA 断言、竞争冒险 |
-| 第5章 面向对象编程基础 | `ch5/ch5学习笔记.md` | `class`/`object`/`handle`、构造函数、静态变量/方法、组合、深拷贝/浅拷贝、访问控制 |
-| 第6章 随机化 | `ch6/ch6学习笔记.md` | `rand`/`randc`、`constraint`/`inside`/`dist`、`constraint_mode`、`randomize() with`、数组约束、事务序列 |
-| 第7章 线程以及线程间的通信 | `ch7/ch7学习笔记.md` | `fork`/`join`/`join_none`/`join_any`、`disable`/`disable fork`、`event`/`semaphore`/`mailbox` |
-| 第8章 OOP高级技巧 | `ch8/ch8学习笔记.md` | 继承、多态、虚方法、`$cast` 向下转型、抽象类、纯虚方法 |
-| 第9章 功能覆盖率 | `ch9/ch9学习笔记.md` | `covergroup`/`coverpoint`、交叉覆盖率、仓（bin）、覆盖率选项、采样触发 |
 
 ## 新建章节
 
